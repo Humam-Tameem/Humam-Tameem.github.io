@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Diagram: an air handling unit with sensors wired to a Desigo PXC4 DDC panel, linked over BACnet/IP to a Desigo CC workstation and reports">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16213A" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#22D3EE"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" fill="#0B1220"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="40" y="52" fill="#22D3EE" font-size="15" letter-spacing="2">BUILDING MANAGEMENT SYSTEM</text>
+    <text x="40" y="76" fill="#64748B" font-size="13">pharmaceutical factory · Siemens Desigo</text>
+  </g>
+
+  <!-- sensor wiring to the DDC panel -->
+  <g fill="none" stroke="#3B4D72" stroke-width="2">
+    <path d="M140 150V128H470"/>
+    <path d="M240 150V128"/>
+    <path d="M370 150V128"/>
+  </g>
+
+  <!-- AHU -->
+  <rect x="50" y="150" width="360" height="110" rx="6" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <g stroke="#94A3B8" stroke-width="2" stroke-linecap="round">
+    <line x1="70" y1="172" x2="92" y2="186"/>
+    <line x1="70" y1="198" x2="92" y2="212"/>
+    <line x1="70" y1="224" x2="92" y2="238"/>
+  </g>
+  <polyline points="122,166 134,180 122,194 134,208 122,222 134,236 122,250" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <g stroke="#22D3EE" stroke-width="2">
+    <line x1="176" y1="166" x2="176" y2="246"/><line x1="188" y1="166" x2="188" y2="246"/>
+    <line x1="200" y1="166" x2="200" y2="246"/><line x1="212" y1="166" x2="212" y2="246"/>
+  </g>
+  <circle cx="300" cy="205" r="36" fill="none" stroke="#94A3B8" stroke-width="2"/>
+  <g fill="#1E2A44" stroke="#94A3B8" stroke-width="1.5">
+    <path d="M300 205C292 186 298 175 310 172C316 184 310 196 300 205z"/>
+    <path d="M300 205C319 197 330 203 333 215C321 221 309 215 300 205z"/>
+    <path d="M300 205C308 224 302 235 290 238C284 226 290 214 300 205z"/>
+    <path d="M300 205C281 213 270 207 267 195C279 189 291 195 300 205z"/>
+  </g>
+  <circle cx="300" cy="205" r="6" fill="#22D3EE"/>
+  <line x1="14" y1="205" x2="44" y2="205" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="416" y1="205" x2="452" y2="205" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#22D3EE">
+    <circle cx="140" cy="150" r="6"/><circle cx="240" cy="150" r="6"/><circle cx="370" cy="150" r="6"/>
+  </g>
+
+  <!-- DDC panel -->
+  <rect x="470" y="120" width="130" height="190" rx="4" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <rect x="488" y="140" width="94" height="50" rx="3" fill="#1E2A44" stroke="#22D3EE" stroke-width="1.5"/>
+  <g fill="#1E2A44">
+    <rect x="488" y="206" width="94" height="8" rx="2"/><rect x="488" y="222" width="94" height="8" rx="2"/>
+    <rect x="488" y="238" width="94" height="8" rx="2"/><rect x="488" y="254" width="94" height="8" rx="2"/>
+    <rect x="488" y="270" width="94" height="8" rx="2"/><rect x="488" y="286" width="94" height="8" rx="2"/>
+  </g>
+
+  <!-- BACnet link to the workstation -->
+  <line x1="600" y1="215" x2="676" y2="215" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Desigo CC workstation -->
+  <rect x="680" y="70" width="330" height="230" rx="8" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <line x1="680" y1="96" x2="1010" y2="96" stroke="#2A3B5E" stroke-width="1.5"/>
+  <line x1="845" y1="300" x2="845" y2="322" stroke="#64748B" stroke-width="2"/>
+  <line x1="800" y1="322" x2="890" y2="322" stroke="#64748B" stroke-width="2"/>
+  <rect x="692" y="108" width="76" height="22" rx="3" fill="#13253D" stroke="#22D3EE" stroke-width="1.5"/>
+  <g fill="#13253D">
+    <rect x="692" y="138" width="76" height="22" rx="3"/><rect x="692" y="168" width="76" height="22" rx="3"/>
+    <rect x="692" y="198" width="76" height="22" rx="3"/><rect x="692" y="228" width="76" height="22" rx="3"/>
+  </g>
+  <g stroke="#2A3B5E" stroke-width="1">
+    <line x1="790" y1="140" x2="992" y2="140" stroke-dasharray="4 5"/>
+    <line x1="790" y1="190" x2="992" y2="190" stroke-dasharray="4 5"/>
+    <line x1="790" y1="240" x2="992" y2="240" stroke-dasharray="4 5"/>
+  </g>
+  <line x1="790" y1="112" x2="790" y2="282" stroke="#3B4D72" stroke-width="1.5"/>
+  <line x1="790" y1="282" x2="996" y2="282" stroke="#3B4D72" stroke-width="1.5"/>
+  <polyline points="792,214 806,214 806,206 820,206 820,200 834,200 834,192 848,192 848,198 862,198 862,208 876,208 876,218 890,218 890,212 904,212 904,200 918,200 918,186 932,186 932,180 946,180 946,190 960,190 960,202 974,202 974,196 990,196" fill="none" stroke="#22D3EE" stroke-width="2"/>
+
+  <!-- reports -->
+  <line x1="1012" y1="195" x2="1036" y2="195" stroke="#3B4D72" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="1040" y="120" width="120" height="150" rx="6" fill="#0F1A2E" stroke="#2A3B5E" stroke-width="1.5"/>
+  <g fill="#22D3EE">
+    <rect x="1058" y="208" width="16" height="46" rx="2"/>
+    <rect x="1082" y="184" width="16" height="70" rx="2"/>
+    <rect x="1106" y="222" width="16" height="32" rx="2"/>
+    <rect x="1130" y="168" width="16" height="86" rx="2" fill-opacity="0.6"/>
+  </g>
+  <line x1="1052" y1="256" x2="1150" y2="256" stroke="#3B4D72" stroke-width="1.5"/>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8" letter-spacing="1" text-anchor="middle">
+    <text x="151" y="144" font-size="11" text-anchor="start">T</text>
+    <text x="251" y="144" font-size="11" text-anchor="start">RH</text>
+    <text x="381" y="144" font-size="11" text-anchor="start">DP</text>
+    <text x="230" y="290">AIR HANDLING UNIT</text>
+    <text x="535" y="171" fill="#22D3EE">PXC4</text>
+    <text x="535" y="334">DDC PANEL</text>
+    <text x="638" y="205" font-size="11" letter-spacing="0">BACnet/IP</text>
+    <text x="730" y="123" fill="#CBD5E1" font-size="11" letter-spacing="0">AHU-01</text>
+    <text x="730" y="153" font-size="11" letter-spacing="0">AHU-02</text>
+    <text x="730" y="183" font-size="11" letter-spacing="0">AHU-03</text>
+    <text x="730" y="213" font-size="11" letter-spacing="0">AHU-04</text>
+    <text x="730" y="243" font-size="11" letter-spacing="0">AHU-05</text>
+    <text x="845" y="350">DESIGO CC</text>
+    <text x="1100" y="292">REPORTS</text>
+  </g>
+  <text x="696" y="89" fill="#CBD5E1" font-size="12" letter-spacing="1" font-family="ui-monospace, Menlo, Consolas, monospace">AHU-01 · RETURN AIR · 15 MIN</text>
+</svg>

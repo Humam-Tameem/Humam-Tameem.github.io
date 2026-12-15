@@ -91,7 +91,17 @@
 
         </div>
         <div class="headshot">
+            {% if site.hero_3d == false %}
             <img src="{{ site.profile_image }}" alt="{{ site.name }}">
+            {% else %}
+            <!-- 3D network globe (assets/js/globe.js). Set hero_3d: false in _config.yml to show profile_image instead. -->
+            <div class="hero-3d">
+                <canvas id="hero-globe" role="img" aria-label="Rotating 3D network of connected nodes"></canvas>
+                <span class="hero-3d-hint" aria-hidden="true">DRAG TO ROTATE</span>
+            </div>
+            <noscript><style>.hero-3d{display:none}</style><img src="{{ site.profile_image }}" alt="{{ site.name }}"></noscript>
+            <script src="{{ '/assets/js/globe.js' | relative_url }}" defer></script>
+            {% endif %}
         </div>
     </div>
 

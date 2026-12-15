@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Diagram: two drinking-water units and an MCC wired to a redundant S7-1517H PLC with ET 200SP HA I/O, a WinCC HMI and a Modbus TCP link to the refinery DCS">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16213A" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#22D3EE"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" fill="#0B1220"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="40" y="52" fill="#22D3EE" font-size="15" letter-spacing="2">PLC / SCADA</text>
+    <text x="40" y="76" fill="#64748B" font-size="13">drinking-water units · oil refinery</text>
+  </g>
+
+  <!-- signal wiring -->
+  <g fill="none" stroke="#3B4D72" stroke-width="2">
+    <path d="M300 170H490V270H510"/>
+    <path d="M160 290H190"/>
+    <path d="M470 285H510"/>
+    <path d="M560 200V250"/>
+    <path d="M680 200V250"/>
+  </g>
+
+  <!-- water units -->
+  <rect x="60" y="140" width="100" height="170" rx="8" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <rect x="62" y="222" width="96" height="86" rx="6" fill="#22D3EE" fill-opacity="0.22"/>
+  <line x1="62" y1="222" x2="158" y2="222" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="190" y="120" width="110" height="190" rx="8" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <rect x="192" y="190" width="106" height="118" rx="6" fill="#22D3EE" fill-opacity="0.22"/>
+  <line x1="192" y1="190" x2="298" y2="190" stroke="#22D3EE" stroke-width="2"/>
+
+  <!-- MCC -->
+  <rect x="360" y="230" width="110" height="110" rx="4" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <g fill="#1E2A44">
+    <rect x="372" y="246" width="86" height="20" rx="2"/>
+    <rect x="372" y="276" width="86" height="20" rx="2"/>
+    <rect x="372" y="306" width="86" height="20" rx="2"/>
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="446" cy="256" r="4"/><circle cx="446" cy="286" r="4"/>
+  </g>
+  <circle cx="446" cy="316" r="4" fill="#F59E0B"/>
+
+  <!-- redundant PLC -->
+  <rect x="520" y="110" width="80" height="90" rx="4" fill="#0F1A2E" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="640" y="110" width="80" height="90" rx="4" fill="#0F1A2E" stroke="#22D3EE" stroke-width="2"/>
+  <g fill="#22D3EE">
+    <circle cx="536" cy="128" r="3.5"/><circle cx="548" cy="128" r="3.5"/>
+    <circle cx="656" cy="128" r="3.5"/><circle cx="668" cy="128" r="3.5"/>
+  </g>
+  <line x1="600" y1="155" x2="640" y2="155" stroke="#22D3EE" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- ET 200SP HA rack -->
+  <rect x="510" y="250" width="220" height="56" rx="4" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <g fill="#1E2A44">
+    <rect x="522" y="258" width="18" height="40" rx="2"/><rect x="545" y="258" width="18" height="40" rx="2"/>
+    <rect x="568" y="258" width="18" height="40" rx="2"/><rect x="591" y="258" width="18" height="40" rx="2"/>
+    <rect x="614" y="258" width="18" height="40" rx="2"/><rect x="637" y="258" width="18" height="40" rx="2"/>
+    <rect x="660" y="258" width="18" height="40" rx="2"/><rect x="683" y="258" width="18" height="40" rx="2"/>
+    <rect x="706" y="258" width="18" height="40" rx="2"/>
+  </g>
+
+  <!-- HMI -->
+  <line x1="720" y1="140" x2="796" y2="140" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="800" y="80" width="200" height="130" rx="6" fill="#0F1A2E" stroke="#64748B" stroke-width="2"/>
+  <line x1="800" y1="98" x2="1000" y2="98" stroke="#2A3B5E" stroke-width="1.5"/>
+  <rect x="822" y="116" width="32" height="70" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="824" y="148" width="28" height="36" rx="2" fill="#22D3EE" fill-opacity="0.35"/>
+  <rect x="866" y="110" width="38" height="76" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="868" y="136" width="34" height="48" rx="2" fill="#22D3EE" fill-opacity="0.35"/>
+  <g fill="#22D3EE"><circle cx="930" cy="122" r="4"/><circle cx="930" cy="142" r="4"/></g>
+  <circle cx="930" cy="162" r="4" fill="#F59E0B"/>
+  <g fill="#2A3B5E"><rect x="944" y="118" width="40" height="8" rx="4"/><rect x="944" y="138" width="32" height="8" rx="4"/><rect x="944" y="158" width="36" height="8" rx="4"/></g>
+
+  <!-- DCS link -->
+  <path d="M720 185H770V250H1080V264" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <rect x="1000" y="270" width="160" height="60" rx="6" fill="#0F1A2E" stroke="#22D3EE" stroke-width="2"/>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8" letter-spacing="1" text-anchor="middle">
+    <text x="110" y="336">UNIT 1</text>
+    <text x="110" y="354" fill="#64748B" font-size="12" letter-spacing="0">100 m³/h</text>
+    <text x="245" y="336">UNIT 2</text>
+    <text x="245" y="354" fill="#64748B" font-size="12" letter-spacing="0">150 m³/h</text>
+    <text x="415" y="220">MCC</text>
+    <text x="620" y="96" fill="#22D3EE">S7-1517H · REDUNDANT</text>
+    <text x="560" y="190" fill="#CBD5E1" font-size="12">CPU 1</text>
+    <text x="680" y="190" fill="#CBD5E1" font-size="12">CPU 2</text>
+    <text x="620" y="148" font-size="10" letter-spacing="0">SYNC</text>
+    <text x="620" y="328">ET 200SP HA</text>
+    <text x="900" y="232">WinCC HMI</text>
+    <text x="1080" y="305" fill="#CBD5E1">REFINERY DCS</text>
+  </g>
+  <text x="800" y="274" fill="#22D3EE" font-size="12" letter-spacing="1" font-family="ui-monospace, Menlo, Consolas, monospace">MODBUS TCP</text>
+</svg>
