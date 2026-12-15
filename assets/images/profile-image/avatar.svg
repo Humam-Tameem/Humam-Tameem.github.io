@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Humam Tameem monogram">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#16213A" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#0B1220"/>
+  <rect width="400" height="400" fill="url(#grid)"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="600 42 18 42" transform="rotate(-60 200 200)"/>
+  <text x="200" y="250" text-anchor="middle" fill="#F1F5F9" font-size="140" font-weight="700" letter-spacing="4" font-family="'Segoe UI', Helvetica, Arial, sans-serif">HT</text>
+  <rect x="172" y="276" width="56" height="6" fill="#22D3EE"/>
+</svg>

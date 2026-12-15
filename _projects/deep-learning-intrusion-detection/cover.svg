@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Diagram: traffic in a software-defined network is passed to a deep neural network that labels it as normal or as an attack class">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16213A" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#22D3EE"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" fill="#0B1220"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+
+  <!-- SDN controller -->
+  <rect x="150" y="40" width="220" height="50" rx="6" fill="#0F1A2E" stroke="#22D3EE" stroke-width="2"/>
+  <text x="260" y="71" text-anchor="middle" fill="#CBD5E1" font-size="15" letter-spacing="1" font-family="ui-monospace, Menlo, Consolas, monospace">SDN CONTROLLER</text>
+
+  <!-- control channels -->
+  <g stroke="#3B4D72" stroke-width="1.5" stroke-dasharray="6 6">
+    <line x1="230" y1="90" x2="130" y2="158"/>
+    <line x1="290" y1="90" x2="390" y2="158"/>
+    <line x1="245" y1="90" x2="200" y2="278"/>
+    <line x1="275" y1="90" x2="330" y2="278"/>
+  </g>
+
+  <!-- data links -->
+  <g stroke="#3B4D72" stroke-width="2.5">
+    <line x1="130" y1="180" x2="390" y2="180"/>
+    <line x1="130" y1="180" x2="200" y2="300"/>
+    <line x1="200" y1="300" x2="330" y2="300"/>
+    <line x1="330" y1="300" x2="390" y2="180"/>
+    <line x1="60" y1="250" x2="130" y2="180"/>
+    <line x1="150" y1="370" x2="200" y2="300"/>
+  </g>
+  <!-- normal flow -->
+  <polyline points="60,250 130,180 390,180 460,240" fill="none" stroke="#22D3EE" stroke-width="3"/>
+  <!-- attack flow -->
+  <polyline points="390,370 330,300 390,180" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="9 6"/>
+
+  <!-- switches -->
+  <g fill="#1E2A44" stroke="#64748B" stroke-width="1.5">
+    <rect x="108" y="158" width="44" height="44" rx="4"/>
+    <rect x="368" y="158" width="44" height="44" rx="4"/>
+    <rect x="178" y="278" width="44" height="44" rx="4"/>
+    <rect x="308" y="278" width="44" height="44" rx="4"/>
+  </g>
+  <!-- hosts -->
+  <circle cx="60" cy="250" r="9" fill="#22D3EE"/>
+  <circle cx="460" cy="240" r="9" fill="#22D3EE"/>
+  <circle cx="150" cy="370" r="9" fill="#0B1220" stroke="#64748B" stroke-width="2"/>
+  <circle cx="390" cy="370" r="10" fill="#F59E0B"/>
+  <text x="410" y="376" fill="#F59E0B" font-size="13" letter-spacing="1" font-family="ui-monospace, Menlo, Consolas, monospace">ATTACKER</text>
+
+  <!-- to the model -->
+  <line x1="500" y1="200" x2="575" y2="200" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="537" y="188" text-anchor="middle" fill="#64748B" font-size="12" font-family="ui-monospace, Menlo, Consolas, monospace">flows</text>
+
+  <!-- neural network -->
+  <g stroke="#1F2C47" stroke-width="1">
+    <path d="M620 134L700 90M620 134L700 134M620 134L700 178M620 134L700 222M620 134L700 266M620 134L700 310M620 178L700 90M620 178L700 134M620 178L700 178M620 178L700 222M620 178L700 266M620 178L700 310M620 222L700 90M620 222L700 134M620 222L700 178M620 222L700 222M620 222L700 266M620 222L700 310M620 266L700 90M620 266L700 134M620 266L700 178M620 266L700 222M620 266L700 266M620 266L700 310"/>
+    <path d="M700 90L780 90M700 90L780 134M700 90L780 178M700 90L780 222M700 90L780 266M700 90L780 310M700 134L780 90M700 134L780 134M700 134L780 178M700 134L780 222M700 134L780 266M700 134L780 310M700 178L780 90M700 178L780 134M700 178L780 178M700 178L780 222M700 178L780 266M700 178L780 310M700 222L780 90M700 222L780 134M700 222L780 178M700 222L780 222M700 222L780 266M700 222L780 310M700 266L780 90M700 266L780 134M700 266L780 178M700 266L780 222M700 266L780 266M700 266L780 310M700 310L780 90M700 310L780 134M700 310L780 178M700 310L780 222M700 310L780 266M700 310L780 310"/>
+    <path d="M780 90L860 150M780 90L860 200M780 90L860 250M780 134L860 150M780 134L860 200M780 134L860 250M780 178L860 150M780 178L860 200M780 178L860 250M780 222L860 150M780 222L860 200M780 222L860 250M780 266L860 150M780 266L860 200M780 266L860 250M780 310L860 150M780 310L860 200M780 310L860 250"/>
+  </g>
+  <g fill="#0B1220" stroke="#64748B" stroke-width="2">
+    <circle cx="620" cy="134" r="9"/><circle cx="620" cy="178" r="9"/><circle cx="620" cy="222" r="9"/><circle cx="620" cy="266" r="9"/>
+    <circle cx="700" cy="90" r="9"/><circle cx="700" cy="134" r="9"/><circle cx="700" cy="178" r="9"/><circle cx="700" cy="222" r="9"/><circle cx="700" cy="266" r="9"/><circle cx="700" cy="310" r="9"/>
+    <circle cx="780" cy="90" r="9"/><circle cx="780" cy="134" r="9"/><circle cx="780" cy="178" r="9"/><circle cx="780" cy="222" r="9"/><circle cx="780" cy="266" r="9"/><circle cx="780" cy="310" r="9"/>
+  </g>
+  <circle cx="860" cy="150" r="10" fill="#22D3EE"/>
+  <circle cx="860" cy="200" r="10" fill="#F59E0B"/>
+  <circle cx="860" cy="250" r="10" fill="#F59E0B"/>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="1">
+    <text x="885" y="155" fill="#22D3EE">NORMAL</text>
+    <text x="885" y="205" fill="#F59E0B">ATTACK · CLASS 1</text>
+    <text x="885" y="255" fill="#F59E0B">ATTACK · CLASS 2</text>
+    <text x="620" y="56" fill="#22D3EE">DEEP NEURAL NETWORK</text>
+    <text x="620" y="360" fill="#64748B" font-size="13" letter-spacing="0">real-time detection on a live SDN</text>
+  </g>
+</svg>

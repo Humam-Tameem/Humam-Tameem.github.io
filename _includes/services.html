@@ -1,0 +1,16 @@
+<!-- SECTION 2: Services (added for this site; the list lives in _config.yml) -->
+<section id="services" class="skills-section services-section">
+    <h2>Services</h2>
+
+    <ul class="skill-categories">
+        {% for service in site.services %}
+        <li>
+            <div class="skills-card">
+                <span class="category-label">{{ service.name }}</span>
+                <p>{{ service.description }}</p>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+
+</section>

@@ -1,0 +1,34 @@
+<!-- SECTION 4: Contact-->
+{% assign formspree = site.formspree-key | default: "" | strip %}
+<section id="contact" class= "contact-section">
+    <h2>Contact</h2>
+
+    <div class="group">
+        <div class="text contact-details{% if formspree == "" %} solo{% endif %}">
+            {% if site.contact.email %}
+            <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
+            {% endif %}
+            {% if site.contact.phone %}
+            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:{{ site.contact.phone | remove: ' ' }}">{{ site.contact.phone }}</a></p>
+            {% endif %}
+            {% if site.contact.location %}
+            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ site.contact.location }}</p>
+            {% endif %}
+        </div>
+
+        {% if formspree != "" %}
+        <form action="https://formspree.io/f/{{ formspree }}" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="message">Message</label>
+            <textarea id="message" cols = "30" rows="10" name="message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        {% endif %}
+    </div>
+  </section>
