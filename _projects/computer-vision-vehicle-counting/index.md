@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Computer-Vision Vehicle Counting (YOLOv5)
+title: Computer-Vision Vehicle Counting
 description: >-
   Field data pipeline for a research client's highway traffic study: two solar-powered
   cameras on a highway bridge send video over 4G for YOLOv5 vehicle detection and counting.
